@@ -1,22 +1,27 @@
 # Django POS System
-A Point of Sale system built with Django featuring role-based access for admin, manager, 
-and teller users.
-## Features
-- User authentication with different roles
-- Admin user management
-- Manager product management and sales reports
-- Teller POS system with transaction processing
-- Responsive web interface
-## Installation
-1. Clone the repository
-2. Create virtual environment: `python -m venv env`
-3. Activate environment: `source env/bin/activate` (Linux/Mac) or `env\Scripts\activate` 
-(Windows)
-4. Install requirements: `pip install -r requirements.txt`
-5. Run migrations: `python manage.py migrate`
-6. Create superuser: `python manage.py createsuperuser`
-7. Run server: `python manage.py runserver`
+
+## Project Overview
+
+Django POS System is an academic point-of-sale application developed using Python and Django.
+
+The project demonstrates the development of a web-based system for point-of-sale operations.
+
 ## Technology Stack
-- Django
-- SQLite (can be configured for other databases)
-- HTML/CSS/JavaScript
+
+- **Programming Language:** Python
+- **Framework:** Django
+- **Database:** [Insert actual database]
+
+## Key Features
+
+- [Add implemented feature 1]
+- [Add implemented feature 2]
+- [Add implemented feature 3]
+
+## Installation and Setup
+
+Refer to the project's requirements and configuration files for the installation instructions.
+
+## Project Type
+
+Academic Software Development Project
